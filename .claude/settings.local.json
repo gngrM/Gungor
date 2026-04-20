@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json,sys; data=json.load\\(sys.stdin\\); print\\(data[0][''text'']\\)\")",
+      "Bash(dart run build_runner build --delete-conflicting-outputs)",
+      "Bash(xargs ls -lh)"
+    ]
+  }
+}
